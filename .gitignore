@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Database and Local Files
+*.db
+*.sqlite3
+/test.db
+
+# Credentials and Secrets
+.env
+
+# Dependencies/Lock files (if not needed for deployment)
+uv.lock
+
+# Operating System Files
+.DS_Store
+Thumbs.db
